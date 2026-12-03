@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/minimax", "destination": "https://minimax-seven-mu.vercel.app/minimax" },
+    { "source": "/minimax/:path*", "destination": "https://minimax-seven-mu.vercel.app/minimax/:path*" }
+  ]
+}
